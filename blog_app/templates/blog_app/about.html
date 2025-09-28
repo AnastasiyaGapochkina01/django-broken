@@ -1,0 +1,9 @@
+{% extends 'blog_app/base.html' %}
+
+{% block title %}Обо мне - Neon Barbell{% endblock %}
+
+{% block content %}
+<div class="about-page">
+    {{ object.content|linebreaks }}
+</div>
+{% endblock %}

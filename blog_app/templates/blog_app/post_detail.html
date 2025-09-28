@@ -1,0 +1,16 @@
+{% extends 'blog_app/base.html' %}
+
+{% block title %}{{ post.title }} - Neon Barbell{% endblock %}
+
+{% block content %}
+<article class="post-detail">
+    <span class="post-type">{{ post.get_post_type_display }}</span>
+    <h1 class="post-title">{{ post.title }}</h1>
+    <div class="post-meta">
+        Опубликовано: {{ post.published_date|date:"d.m.Y H:i" }} | Автор: {{ post.author.username }}
+    </div>
+    <div class="post-content">
+        {{ post.content|linebreaks }}
+    </div>
+</article>
+{% endblock %}
